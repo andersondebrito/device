@@ -1,0 +1,23 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: devices
+      POSTGRES_USER: devices
+      POSTGRES_PASSWORD: devices
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U devices"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    ports:
+      - "9090:9090"      # HTTP port
+      - "5005:5005"      # debug port
+    depends_on:
+      db:
+        condition: service_healthy

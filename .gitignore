@@ -1,0 +1,50 @@
+# ------------------------
+# Maven / Java
+# ------------------------
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# ------------------------
+# IntelliJ IDEA
+# ------------------------
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+hs_err_pid*
+
+# ------------------------
+# OS files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Environment / Secrets
+# ------------------------
+.env
+*.env
+
+# ------------------------
+# Docker
+# ------------------------
+docker-compose.override.yml
+**/Dockerfile.*
+
+# ------------------------
+# Spring Boot / IDE
+# ------------------------
+spring-boot-devtools.properties
