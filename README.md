@@ -59,7 +59,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/devices
     username: devices
-    password: devices123
+    password: devices
   jpa:
     hibernate:
       ddl-auto: update
